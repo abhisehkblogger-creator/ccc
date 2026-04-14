@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  text-align: center;
+  font-family: Arial;
+  background: #f0f0f0;
+}
+
+h2 {
+  margin: 10px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  flex-wrap: wrap;
+}
+
+canvas {
+  border: 2px solid black;
+  background: white;
+  touch-action: none; /* IMPORTANT for mobile */
+  display: block;
+  margin: auto;
+}
